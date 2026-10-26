@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint",
     "test": "tsx --test src/lib/permissions.test.ts src/lib/login.test.ts src/lib/password-token.test.ts src/lib/avatar.test.ts src/lib/project-files.test.ts src/lib/attachments.test.ts src/lib/project-members.test.ts src/lib/messages.test.ts src/lib/direct-channel.test.ts src/lib/task-filters.test.ts src/lib/mentions.test.ts src/lib/search.test.ts",
     "db:seed": "tsx prisma/seed.ts"
